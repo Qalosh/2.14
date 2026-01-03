@@ -1,0 +1,39 @@
+{
+  "name": "my-electron-app",
+  "version": "1.0.1",
+  "description": "Мій перший застосунок",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "author": "Student",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^28.0.0", 
+    "electron-builder": "^24.0.0"
+  },
+  "build": {
+    "appId": "com.student.myapp",
+    "productName": "MyCoolApp",
+    "directories": {
+      "output": "new_build"
+    },
+    "files": [
+      "src/**/*",
+      "index.html",
+      "style.css",
+      "node_modules/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    }
+  }
+}
